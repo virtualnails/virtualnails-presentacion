@@ -50,6 +50,15 @@ Cada persona ve solo lo que le corresponde: la dueña ve todo, la administradora
 | **Inicio: las citas del día**<br><img src="capturas/01-inicio.png" width="420"> | **Inventario por sede**<br><img src="capturas/08-inventario.png" width="420"> |
 | **Clientas**<br><img src="capturas/04-clientes.png" width="420"> | **En el celular**<br><img src="capturas/12-celular-agenda.png" width="200"> |
 
+### La manicurista, desde su celular
+
+Cada manicurista entra con su propio usuario y ve una aplicación hecha para el teléfono: sus citas, las clientas del spa, su caja y su comisión.
+
+| | | |
+| --- | --- | --- |
+| **Su día de un vistazo**<br><img src="capturas/20-manicurista-inicio.png" width="240"> | **Su agenda y espacios libres**<br><img src="capturas/21-manicurista-agenda.png" width="240"> | **Detalle de la cita**<br><img src="capturas/22-manicurista-cita.png" width="240"> |
+| **Agendar una cita en segundos**<br><img src="capturas/23-manicurista-nueva-cita.png" width="240"> | **Clientas**<br><img src="capturas/24-manicurista-clientes.png" width="240"> | **Mi caja y mi comisión**<br><img src="capturas/25-manicurista-caja.png" width="240"> |
+
 ## Cómo está construido
 
 ```mermaid
